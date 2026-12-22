@@ -1,8 +1,10 @@
 ## Custom camera
 
-Open **Settings** with the gear button and turn on **Custom camera** to zoom further out in the game. **Zoom** is the camera distance (the original game uses about 10.5) and **View** is how far terrain is drawn before it fades into fog (about 26.3 originally). The initial values, 30 and 50, suit 1920x1080. High values can cause glitches or crash the game.
+Open **Settings** and turn on **Custom camera** to zoom further out in the game. Set how far with the **Zoom** slider, or type the number beside it. The value is the largest camera distance: the original game uses about 10.5, so the default of 30 zooms out 2.8 times as far. Values above 30 can cause graphical glitches or crash the game.
 
-The values are applied in memory each time the game is started from Mod Studio, including with runtime effects or a prepared game network. `Empires_DMW.exe` is not modified, and games started elsewhere keep their own camera. An executable already changed by EmpiresDMWZoomChanger also works; the values chosen here replace its zoom for that launch. Changes take effect at the next launch. Multiplayer use has not been verified.
+How far terrain is drawn follows the zoom automatically. At 4:3 resolutions, some fog can appear at the top of the screen from a zoom of about 21.
+
+The values are applied in memory each time the game is started from Mod Studio, including with runtime effects or a prepared game network. `Empires_DMW.exe` is not modified, and games started elsewhere keep their own camera. An executable already changed by EmpiresDMWZoomChanger also works; the zoom chosen here replaces its own for that launch. Changes take effect at the next launch. Multiplayer use has not been verified.
 
 ## Widescreen resolutions
 
