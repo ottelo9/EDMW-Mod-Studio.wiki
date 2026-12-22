@@ -17,3 +17,7 @@ The game's video options only list 4:3 resolutions up to 1600x1200. Turn on **Wi
 Turning it on places `d3d8.dll` and `d3d9.dll` in the game folder, so DXVK is also used when the game is started without Mod Studio. Turning it off removes them. Other files with these names are never replaced; remove them first if Mod Studio reports a conflict. DXVK may write log files to the game folder.
 
 The game remembers its resolution. Choose 1920x1200 or less in the game **before** turning DXVK off.
+
+## Skip intros
+
+Turn on **Skip intros** in **Settings** to start the game without the two company videos. Like the custom camera, this changes only the running game and works when the game is started from Mod Studio. It is off by default.
