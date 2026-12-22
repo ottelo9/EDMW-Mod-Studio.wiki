@@ -21,6 +21,14 @@ Choose **Export to friends** from the Map Designer toolbar or the Civilization E
 
 Keep the application open and connected to receive invitations and exports in any workspace. The free Render relay can sleep when idle; startup connection waits for it to wake. Pending exports expire after ten minutes. A restart or lost connection ends active rooms and transfers; use **Friends** to reconnect after a live disconnect. Mod Studio connects again automatically the next time it launches. Save editable projects normally. The desktop retains signed identity and friendship approvals so both friends can recover their accepted contact when reconnecting to the same relay. A saved contact stays offline until its peer confirms the approval; removing a friend clears the saved approval. The relay must keep its signing secret unchanged. Credentials are protected for the current Windows user and stored separately for each relay endpoint; another Windows account has a separate identity. Saved custom relay URLs remain selected when you reopen Friends. Profiles from the earlier relay build update once to a new friend code and must exchange codes again.
 
+## CD key for multiplayer games
+
+Every player in a multiplayer game needs a different CD key. If two players use the same key, the game refuses to let the second one join.
+
+1. Close EDMW.
+2. In Mod Studio, open **Settings** and choose **Remove CD key**, then confirm. The stored key is encoded and cannot be brought back, so have your own key ready.
+3. Start the game and enter your key when it asks for one.
+
 ## Share installed content from Home
 
 Home's **Custom maps** and **Civilization edits** panels let you share the item already installed in the selected game folder. Your currently open map and civilization documents are not used or replaced.

@@ -1,4 +1,7 @@
 1. Download and open [the latest EDMW.Mod.Studio.exe](https://github.com/ottelo9/EDMW-Mod-Studio/releases/latest), or open `dist/EDMW Mod Studio.exe` after a local source build.
+
+   The version is shown at the bottom left of the start page. When a newer one is available, **Update to …** appears there. Click it to download the update and restart Mod Studio; nothing is downloaded without your confirmation. Versions up to 1.5.0 do not have this function and must be replaced by hand once.
+
 2. Open **Settings** on the start page or with the small button in the top-right toolbar. Click the path shown there to change the EDMW installation folder.
 3. Choose a terrain type and paint directly on the map canvas.
 4. Use the left rail to adjust the brush or generate random land. Terrain, resources, and player starts are arranged as full-width sections in the right inspector, with Elevation and Ramps side by side at the bottom.
